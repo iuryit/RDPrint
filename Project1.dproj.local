@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2019/07/01 09:51:01.000.843,=E:\Documentos\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2019/07/01 09:55:40.000.316,=E:\Documentos\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2019/07/01 10:30:12.000.816,=E:\Documentos\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2019/07/01 10:43:04.000.251,=E:\Documentos\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2020/05/19 13:14:44.000.772,=E:\Documentos\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2020/06/23 16:42:23.000.545,=E:\Documentos\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2020/06/23 16:42:23.000.700,=E:\Documentos\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2021/08/02 11:28:56.000.226,=E:\Documentos\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2021/08/10 17:10:40.000.508,=E:\Documentos\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2021/08/10 17:20:18.000.625,E:\Iury\Trenamento\Exemplos_Delphi\RDPrint\Unit1.dfm=E:\Documentos\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2021/08/10 17:20:18.000.625,E:\Iury\Trenamento\Exemplos_Delphi\RDPrint\Unit1.pas=E:\Documentos\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2021/08/10 17:20:20.000.666,E:\Iury\Trenamento\Exemplos_Delphi\RDPrint\Project1.dproj=E:\Documentos\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
